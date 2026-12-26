@@ -974,6 +974,7 @@
     "app.vod.add.optionsPanel.forAutomaticAudioFallbackLabel": "适用于 {automaticAudioFallbackLabel}",
     "app.vod.add.optionsPanel.mergeIntoFile": "合并到文件中",
     "app.vod.add.optionsPanel.mkvIsRequiredWhileADolby": "生成杜比视界混合版时必须使用 MKV 格式。",
+    "app.vod.add.optionsPanel.mp4RequiredFor3d": "3D 视频需要使用 MP4 格式才能保留左右眼画面。",
     "app.vod.add.optionsPanel.noDubPreferenceTheServiceDefault": "未指定配音偏好，将使用平台默认音轨。",
     "app.vod.add.optionsPanel.noMatchingTracks": "没有匹配的音轨。",
     "app.vod.add.optionsPanel.noSubtitlesSelected": "未选择字幕。",

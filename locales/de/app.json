@@ -974,6 +974,7 @@
     "app.vod.add.optionsPanel.forAutomaticAudioFallbackLabel": "für {automaticAudioFallbackLabel}",
     "app.vod.add.optionsPanel.mergeIntoFile": "In Datei einbetten",
     "app.vod.add.optionsPanel.mkvIsRequiredWhileADolby": "Für die Erstellung eines Dolby-Vision-Hybrids ist MKV erforderlich.",
+    "app.vod.add.optionsPanel.mp4RequiredFor3d": "Für 3D-Videos ist MP4 erforderlich, damit beide Ansichten erhalten bleiben.",
     "app.vod.add.optionsPanel.noDubPreferenceTheServiceDefault": "Keine bevorzugte Tonspur. Es gilt die Vorgabe des Dienstes.",
     "app.vod.add.optionsPanel.noMatchingTracks": "Keine passenden Spuren.",
     "app.vod.add.optionsPanel.noSubtitlesSelected": "Keine Untertitel ausgewählt.",
