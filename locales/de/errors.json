@@ -121,6 +121,7 @@
     "errors.REFRESH_INVALID": "Das Aktualisierungstoken ist ungültig.",
     "errors.REQUEST_FAILED": "Die Anfrage konnte nicht abgeschlossen werden.",
     "errors.REQUEST_INVALID": "Prüfe das Format und die Felder der Anfrage.",
+    "errors.RESELLER_CHECKOUT_DISABLED": "Die Online-Zahlung ist deaktiviert. Zum Aufladen deines Guthabens schreib uns im Support-Chat.",
     "errors.RESELLER_NOT_FOUND": "Konto nicht gefunden.",
     "errors.RESELLER_REQUIRED": "Du brauchst eine Freigabe als Vertriebspartner.",
     "errors.RESELLER_SUSPENDED": "Der Zugang zum Vertriebs- und Empfehlungsprogramm ist gesperrt.",

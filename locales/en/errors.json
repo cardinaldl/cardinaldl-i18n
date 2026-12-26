@@ -121,6 +121,7 @@
     "errors.REFRESH_INVALID": "Refresh token is invalid.",
     "errors.REQUEST_FAILED": "Unable to complete the request.",
     "errors.REQUEST_INVALID": "Check the request format and fields.",
+    "errors.RESELLER_CHECKOUT_DISABLED": "Online checkout is disabled. To top up your balance, contact us via support chat.",
     "errors.RESELLER_NOT_FOUND": "Account not found.",
     "errors.RESELLER_REQUIRED": "Approved reseller access is required.",
     "errors.RESELLER_SUSPENDED": "Reseller and referral access is suspended.",

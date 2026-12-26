@@ -121,6 +121,7 @@
     "errors.REFRESH_INVALID": "刷新令牌无效。",
     "errors.REQUEST_FAILED": "无法完成请求。",
     "errors.REQUEST_INVALID": "请检查请求格式和各字段的内容。",
+    "errors.RESELLER_CHECKOUT_DISABLED": "在线支付已停用。如需充值，请通过客服聊天联系我们。",
     "errors.RESELLER_NOT_FOUND": "未找到账号。",
     "errors.RESELLER_REQUIRED": "需要已获批准的经销商权限。",
     "errors.RESELLER_SUSPENDED": "经销商和推荐计划权限已暂停。",
