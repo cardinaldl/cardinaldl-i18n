@@ -3,5 +3,6 @@
     "de": { "name": "Deutsch", "direction": "ltr" },
     "zh-CN": { "name": "简体中文", "direction": "ltr" },
     "es": { "name": "Español", "direction": "ltr" },
-    "ro": { "name": "Română", "direction": "ltr" }
+    "ro": { "name": "Română", "direction": "ltr" },
+    "fr": { "name": "Français", "direction": "ltr" }
 }
